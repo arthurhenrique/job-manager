@@ -1,7 +1,7 @@
 module hasty-challenge-manager
 
 // +heroku goVersion go1.16
-go 1.19
+go 1.23.0
 
 require (
 	github.com/Masterminds/squirrel v1.5.3
@@ -9,7 +9,7 @@ require (
 	github.com/gorilla/mux v1.8.0
 	github.com/jackc/pgx/v4 v4.6.1-0.20200606145419-4e5062306904
 	github.com/jackc/pgx/v5 v5.2.0
-	github.com/rs/cors v1.8.3
+	github.com/rs/cors v1.12.0
 	github.com/sirupsen/logrus v1.8.0
 	github.com/spf13/cobra v1.6.1
 )
